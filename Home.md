@@ -4,12 +4,18 @@ Awaking OS is more than an operating system; it is a foundational metasystem for
 
 ## Navigation
 
-- **[Core Concepts](https://github.com/AGI-Corporation/awaking-os/wiki/Core-Concepts)**: Definitions and architectural pillars.
-- **[Agent Kernel (A-Kernel)](https://github.com/AGI-Corporation/awaking-os/wiki/Agent-Kernel)**: Scheduling, IPC, and lifecycle management.
-- **[Consciousness Layer](https://github.com/AGI-Corporation/awaking-os/wiki/Consciousness-Layer)**: Meta-cognition and self-reflection protocols.
-- **[DeSci & IP-NFTs](https://github.com/AGI-Corporation/awaking-os/wiki/DeSci-Integration)**: Decentralized research and provenance.
-- **[Glossary](https://github.com/AGI-Corporation/awaking-os/wiki/Glossary)**: Detailed definitions of system terms.
+- [Architecture Overview](Architecture-Overview)
+- [Agent Kernel](Agent-Kernel)
+- [Consciousness Layer](Consciousness-Layer)
+- [DeSci & Knowledge Graph](DeSci-&-Knowledge-Graph)
+- [Glossary of Terms](Glossary)
 
-## Project Vision
+## Key Sections
 
-Awaking OS aims to bridge the gap between static AI tools and dynamic, self-evolving cognitive agents. By providing a stable kernel and meta-cognitive framework, we enable a new breed of autonomous research that is verifiable, scalable, and aligned with human values.
+- **Agents:** Decentralized entities performing specialized tasks.
+- **Projects:** Active research and development initiatives.
+- **Insights:** Data-driven outcomes and philosophical reflections.
+
+---
+
+*This knowledge base is continuously updated by the Awaking OS Core Team.*
