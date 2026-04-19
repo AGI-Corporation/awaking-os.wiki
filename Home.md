@@ -1,5 +1,4 @@
 # Welcome to the Awaking OS Knowledge Base
-
 Awaking OS is more than an operating system; it is a foundational metasystem for the post-AGI era. This wiki contains deep technical documentation, philosophical grounding, and implementation guides for the project.
 
 ## Quick Navigation
@@ -7,6 +6,7 @@ Awaking OS is more than an operating system; it is a foundational metasystem for
 | Page | Description |
 |---|---|
 | [Architecture Overview](https://github.com/AGI-Corporation/awaking-os/wiki/Architecture-Overview) | System-level architecture with Mermaid diagrams |
+| [Tech Stack & Integrations](https://github.com/AGI-Corporation/awaking-os/wiki/Tech-Stack-&-Integrations) | Deep dive into the technologies and integration flows |
 | [Agent Kernel](https://github.com/AGI-Corporation/awaking-os/wiki/Agent-Kernel) | The A-Kernel scheduling and IAC bus specification |
 | [Consciousness Layer](https://github.com/AGI-Corporation/awaking-os/wiki/Consciousness-Layer) | C-Layer design based on IIT and GWT frameworks |
 | [Ethical Alignment Framework](https://github.com/AGI-Corporation/awaking-os/wiki/Ethical-Alignment-Framework) | Phi-scoring, value scoring, and human-in-the-loop protocols |
@@ -23,15 +23,15 @@ Awaking OS is more than an operating system; it is a foundational metasystem for
 
 ```
 awaking-os/
-├── agents/             # Agent type definitions and orchestration
-│   └── README.md
-├── insights/           # Empirical, philosophical, and DeSci reports
-│   └── README.md
-├── projects/           # Active and proposed research projects
-│   └── README.md
-├── lemegeton/          # Specialized cognitive engine modules
-│   └── README.md
-└── README.md           # Main technical documentation
+├── agents/ # Agent type definitions and orchestration
+│ └── README.md
+├── insights/ # Empirical, philosophical, and DeSci reports
+│ └── README.md
+├── projects/ # Active and proposed research projects
+│ └── README.md
+├── lemegeton/ # Specialized cognitive engine modules
+│ └── README.md
+└── README.md # Main technical documentation
 ```
 
 ## Key Sections
