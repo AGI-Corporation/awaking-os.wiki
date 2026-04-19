@@ -9,9 +9,12 @@ Awaking OS is more than an operating system; it is a foundational metasystem for
 | [Architecture Overview](Architecture-Overview) | System-level architecture with Mermaid diagrams |
 | [Agent Kernel](Agent-Kernel) | The A-Kernel scheduling and IAC bus specification |
 | [Consciousness Layer](Consciousness-Layer) | C-Layer design based on IIT and GWT frameworks |
+| [Ethical Alignment Framework](Ethical-Alignment-Framework) | Phi-scoring, value scoring, and human-in-the-loop protocols |
 | [DeSci & Knowledge Graph](DeSci-&-Knowledge-Graph) | Decentralized science and semantic knowledge storage |
+| [Project Genome](Project-Genome) | Longevity genomics and biological age reversal research |
+| [Project Neuron](Project-Neuron) | Cetacean bioacoustics and neural language mapping |
+| [Project Roadmap](Project-Roadmap) | 4-phase Gantt roadmap from 2025–2026 |
 | [Glossary of Terms](Glossary) | Definitions for all key Awaking OS terms |
-| [Project Roadmap](Project-Roadmap) | 4-phase Gantt roadmap from 2025-2026 |
 
 ## Repository Structure
 
@@ -39,7 +42,8 @@ awaking-os/
 - **IAC Bus:** The Inter-Agent Communication Bus — the nervous system of the OS.
 - **AGI-RAM:** The persistent, vector-enhanced knowledge memory of the system.
 - **C-Layer:** The Consciousness Layer, responsible for ethical alignment and global workspace broadcasting.
+- **Phi Anomaly:** A deviation in integrated information score triggering automated oversight and human review.
 
 ---
 
-*This knowledge base is continuously updated by the Awaking OS Core Team at [AGI Corporation](https://github.com/AGI-Corporation).*
+This knowledge base is continuously updated by the Awaking OS Core Team at [AGI Corporation](https://github.com/AGI-Corporation).
