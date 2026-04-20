@@ -1,55 +1,49 @@
-# 🛠️ Tech Stack & Integrations
+🛠️ Tech Stack & Integrations
+=============================
 
 This page provides a deep dive into the technologies powering Awaking OS and how they are integrated to form a cohesive, self-evolving metasystem.
+
+---
 
 ## 🏗️ Core Technologies
 
 ### 1. Orchestration: LangGraph & CrewAI
-- **Role**: Manages the complex state transitions and task handoffs between agents.
-- **Integration**: The A-Kernel uses LangGraph for long-running stateful workflows and CrewAI for autonomous swarm task execution.
+* • **Role**: Manages complex state transitions and task handoffs.
+* • **Integration**: Uses LangGraph for stateful workflows and CrewAI for autonomous swarms. See [Structures](Structures) for mapping.
 
 ### 2. Cognitive Core: Dual-LLM (Jachin & Boaz)
-- **Role**: Provides redundant, high-dimensional reasoning capabilities.
-- **Integration**: GPT-4 acts as the "Jachin" (Stability) pillar for structured logic, while Claude 3.5 Sonnet / Llama-3 acts as "Boaz" (Strength) for creative and adversarial testing.
+* • **Role**: Redundant reasoning and adversarial testing.
+* • **Integration**: GPT-4 (Jachin) and Claude 3.5 (Boaz) are exposed as OS skills. See [Agents & Skills](Agents-&-Skills).
 
 ### 3. Memory & Knowledge: Pinecone & Neo4j
-- **Role**: High-performance semantic retrieval and relationship mapping.
-- **Integration**: Pinecone stores 1536-dimensional embeddings for RAG, while Neo4j maps the "93 Chambers" of the AGI-RAM knowledge graph.
+* • **Role**: Semantic retrieval and relationship mapping.
+* • **Integration**: Pinecone stores high-dimensional embeddings while Neo4j maps the [93 Chambers](Structures#3-the-93-chambers).
 
 ### 4. Communication: FastAPI & WebSockets
-- **Role**: Low-latency Inter-Agent Communication (IAC).
-- **Integration**: Agents communicate via a real-time IAC Bus implemented using WebSockets for streaming telemetry and FastAPI for RESTful governance.
+* • **Role**: Low-latency Inter-Agent Communication (IAC).
+* • **Integration**: Real-time IAC Bus for streaming telemetry and governance.
 
 ---
 
-## 📊 System Flow Diagram
-
-```mermaid
-graph TD
-    subgraph "Metasystem Layers"
-        C_Layer[Consciousness Layer]
-        A_Kernel[Agent Kernel]
-        Memory[(AGI-RAM)]
-    end
-
-    subgraph "External Integrations"
-        Pinecone[Pinecone Vector DB]
-        GitHub[GitHub Actions CI/CD]
-        Models[Dual-LLM Interface]
-    end
-
-    C_Layer -- Governance --> A_Kernel
-    A_Kernel -- Orchestration --> Models
-    Models -- Embeddings --> Pinecone
-    Pinecone -- Context --> Memory
-    Memory -- State --> A_Kernel
-    A_Kernel -- Somatic Repair --> GitHub
-```
+## 🤖 Intelligence Layer
+* • **Agents**: System, Domain, and Interface agents defined in [Agents & Skills](Agents-&-Skills).
+* • **Skills**: Global registry of tools (Genomic RAG, IP-NFT ops, etc.) documented in [Agents & Skills](Agents-&-Skills#skill-registry).
+* • **Governance**: Ethical and capability contracts enforced via [Ethical Alignment Framework](Ethical-Alignment-Framework).
 
 ---
 
 ## 🚀 Deployment & Scaling
+* • **Planetary Pentacles**: Containerized microservices mapped to infrastructure roles. See [Planetary Pentacles](Planetary-Pentacles).
+* • **Jupiter Scaling**: Predictive K8s auto-scaling based on IAC bus load.
+* • **Somatic Recombination**: Self-healing via GitHub Actions and AgentSpec re-linting.
 
-- **Containerization**: Dockerized microservices for each "Planetary Pentacle".
-- **Scaling**: Jupiter scaling protocols manage Kubernetes pods dynamically based on task priority and IAC bus load.
-- **Self-Healing**: Somatic Recombination uses GitHub Actions to automatically patch and redeploy agents that fail ethical or functional linting.
+---
+
+## Related Pages
+* • [Architecture Overview](Architecture-Overview)
+* • [Agents & Skills](Agents-&-Skills)
+* • [Structures](Structures)
+* • [Planetary Pentacles](Planetary-Pentacles)
+* • [Lemegeton Engine](Lemegeton-Engine)
+* • [Ethical Alignment Framework](Ethical-Alignment-Framework)
+* • [Project Roadmap](Project-Roadmap)
